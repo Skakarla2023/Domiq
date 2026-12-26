@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DOMIQ — Family Vault (v2.0 security-focused local MVP)
 
 DOMIQ is a local full-stack family document vault. It uses React + Vite, Node.js/Express, bcrypt password hashing, file-backed sessions, JSON metadata, and AES-256-GCM encrypted local file storage.
@@ -82,3 +83,4 @@ Important remaining production work:
 ## Local-only safety
 
 The API binds to `127.0.0.1` by default. Do not change this to `0.0.0.0`, expose the development server to the internet, or use this build as a hosted family vault.
+
